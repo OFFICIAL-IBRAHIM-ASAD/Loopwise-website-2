@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@theme { --color-paper:#eef1ec; --color-pine:#10342b; --color-gold:#f2b234; --font-display:var(--f-d); --font-sans:var(--f-s); }
+html{scroll-behavior:smooth} body{background:var(--color-paper);color:var(--color-pine)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
